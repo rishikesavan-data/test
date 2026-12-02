@@ -45,5 +45,5 @@
 
 23. Git stash
 24. Git stash pop
-25. Git log or git blame
+25. Git log
 26. Git log --oneline
